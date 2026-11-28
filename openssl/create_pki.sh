@@ -82,9 +82,11 @@ create_root_ca_creds "root-ca"
 create_org_creds "server" "root-ca"
 cat server.key server.crt > server.pem
 
-create_child_ca_creds "intermediate-ca" "root-ca"
-create_org_creds "client" "intermediate-ca"
-cat client.key client.crt intermediate-ca.crt > client.pem
+create_org_creds "direct-client" "root-ca"
+cat direct-client.key direct-client.crt > direct-client.pem
 
-create_org_creds "client2" "root-ca"
-cat client2.key client2.crt > client2.pem
+create_child_ca_creds "subordinate-ca" "root-ca"
+create_child_ca_creds "issuing-ca" "subordinate-ca"
+
+create_org_creds "chained-client" "issuing-ca"
+cat chained-client.key chained-client.crt issuing-ca.crt subordinate-ca.crt > chained-client.pem

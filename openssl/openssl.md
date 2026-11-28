@@ -56,7 +56,7 @@ $ cat grand-child-ca.crt child-ca.crt > intermediate-crt-bundle.pem
 $ openssl verify -verbose -CAfile root-ca.crt -untrusted intermediate-crt-bundle.pem leaf.crt
 $
 $ cat leaf.crt grand-child-ca.crt child-ca.crt > bundle.pem
-$ openssl verify -verbose -CAfile root-ca.crt bundle.pem
+$ openssl verify -verbose -CAfile root-ca.crt -untrusted bundle.pem bundle.pem
 ```
 
 # Misc
