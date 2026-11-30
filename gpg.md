@@ -50,6 +50,20 @@ ssb   ed25519/4AFDDFF72034989B 2022-08-22 [A] [expires: 2027-08-21]
 
 Choose specific subkey to sign:
 ```shell
-gpg -u 0xDF2D08D3! --sign .....
+gpg -u 5D40908F681247A8 --sign .....
 ```
-Please note the exclamation mark `!` after the keyid
+
+Export the primary private key:
+```shell
+$ # exports primary and all subkeys
+$ gpg --armor --export-secret-keys "$FPR" > certify-full.asc
+$ gpg --output revoke.asc --gen-revoke "$FPR"
+$ # copy both to the encrypted media, then verify the backup works:
+$ export GNUPGHOME=$(mktemp -d)
+$ gpg --import certify-full.asc && gpg -K     # should list the secret key
+$ # remove the primary from the daily machine, keeping subkeys:
+$ gpg --armor --export-secret-subkeys "$FPR" > subkeys.asc
+$ gpg --delete-secret-keys "$FPR" && gpg --import subkeys.asc
+$ # the next command shows secret subkeys
+$ gpg -K
+```
