@@ -21,7 +21,7 @@
   "git_panel": {
     "dock": "right"
   },
-  "base_keymap": "VSCode",
+  "base_keymap": "Zed",
   "use_system_prompts": false,
   "use_system_path_prompts": false,
   "git": {
