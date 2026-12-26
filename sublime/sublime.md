@@ -1,6 +1,6 @@
 # Sublime Text
 
-## The `Origami` package:
+## The `Origami` package
 Keybindings also exist for most commands. Origami shortcuts start by pressing
 and releasing ctrl+k (or cmd+k), followed by a second shortcut, like this:
  * ctrl/cmd+k, then an arrow: move focus to the pane in that direction
@@ -9,7 +9,7 @@ and releasing ctrl+k (or cmd+k), followed by a second shortcut, like this:
  * ctrl/cmd+k, then ctrl/cmd+arrow: create an adjacent pane
  * ctrl/cmd+k, then ctrl/cmd+shift+arrow: destroy an adjacent pane
 
-## Select Monokai Classic Theme
+## Select the Monokai Classic theme
 Hit <Ctrl+shift+p> and enter `Monokai Pro: select theme`, hit `Enter`, then
 choose `Monokai Classic`.
 
@@ -17,7 +17,7 @@ choose `Monokai Classic`.
 Press <ctrl+shift+alt+u><code_point><space>, e.g. for entering
 beamed sixteen notes ♬ enter, <ctrl+shift+alt+u>266c<space>.
 
-## The `DoxyDoxygen` package:
+## The `DoxyDoxygen` package
 Keybindings:
 * '/**' + 'Enter' to generate documentation of the following definition
 * 'Alt' + 'Q' to generate documentation of the nearest definition

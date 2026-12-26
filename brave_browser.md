@@ -1,4 +1,4 @@
-## Brave Browser
+# Brave Browser
 
 On the `Settings` page:
 - go to `Privacy and Security` (on the sidebar to the left) -> `Security` and

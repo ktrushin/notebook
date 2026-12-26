@@ -12,7 +12,7 @@ bottom of openssl main man page.
 
 Please see the `create_pki.sh` script.
 
-# Obtain Human-Readable Information
+## Obtain human-readable information
 Print the information from a certificate, key or certificate signing request and
 check their integrity where applicable:
 ```shell
@@ -21,7 +21,7 @@ $ openssl pkey -text -noout -check -in server.key
 $ openssl req -text -noout -verify -in server.csr
 ```
 
-## Verify Key and Certificate Pair
+## Verify key and certificate pair
 Check that the key and the certificate match by testing if their md5
 checksums match.
 For RSA keys:
@@ -59,7 +59,7 @@ $ cat leaf.crt grand-child-ca.crt child-ca.crt > bundle.pem
 $ openssl verify -verbose -CAfile root-ca.crt -untrusted bundle.pem bundle.pem
 ```
 
-# Misc
+## Misc
 Generate private keys:
 ```shell
 $ openssl genpkey -algorithm rsa -pkeyopt rsa_keygen_bits:4096 \

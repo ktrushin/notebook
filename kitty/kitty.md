@@ -1,6 +1,6 @@
-# Kitty terminal emulator
+# Kitty Terminal Emulator
 
-## Installation and Configuration
+## Installation and configuration
 Install kitty and neovim; download themes and set up the `monokai` theme
 ```shell
 $ sudo apt-get install kitty neovim

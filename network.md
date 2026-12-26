@@ -1,4 +1,4 @@
-# Network tools
+# Network Tools
 
 Install a CA certificate system-wide:
 ```shell
@@ -19,7 +19,7 @@ for line in input():
 " | sort | uniq -c | sort -rh | head
 ```
 
-## Tcpdump
+## tcpdump
 ```shell
 $ sudo tcpdump -A -s 0 -i eth0 -w my_host.my_domain.pcap \
     'host my_host.my_domain.com and tcp port 443'

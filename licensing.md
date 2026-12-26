@@ -1,4 +1,4 @@
-# Software licensing
+# Software Licensing
 
 Licenses for popular open source components:
 * libgcc_s and libstdc++:

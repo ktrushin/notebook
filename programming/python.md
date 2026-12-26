@@ -1,6 +1,6 @@
 # Python
 
-## UV
+## uv
 Upgrade Python to new version
 ```shell
 $ uv python list

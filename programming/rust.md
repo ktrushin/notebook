@@ -1,6 +1,6 @@
 # Rust
 
-## Basic Compiling and Testing
+## Basic compiling and testing
 Define a shell function that checks the source code formatting, does linting,
 and runs tests.
 In the Fish shell:
@@ -26,7 +26,7 @@ $ cargo_build_test sort
 $ cargo_build_test sort::tests::test_insertion
 ```
 
-## Run a Unit Test under a Debugger:
+## Run a unit test under a debugger
 ```fish
 $ cargo test --verbose sort::tests::test_insertion
 ...

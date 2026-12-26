@@ -48,7 +48,7 @@ Permanently increase open file limit for a user:
 01. Restart the machine or log out and log in
 
 
-## Miscellaneous Recipes
+## Miscellaneous recipes
 The `date` command cheat sheet:
 ```shell
 # get date as unixtime
@@ -82,7 +82,7 @@ Install Windows 11 into VirtualBox: before installing, disable
 Settings -> System -> Enable EFI (special OSes only)
 
 
-## Ubuntu Post-Installation Setup
+## Ubuntu post-installation setup
 Install system monitor GNOME extensions on Ubuntu 22.04:
 * remove `chrome-gnome-shell`
   ```shell
